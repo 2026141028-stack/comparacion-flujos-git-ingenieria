@@ -1,2 +1,29 @@
-# comparacion-flujos-git-ingenieria
-Estudio comparativo de flujos de trabajo con Git en proyectos de ingeniería.
+# Estudio comparativo de flujos de trabajo con Git
+
+## Descripción
+Proyecto académico de la asignatura Herramientas
+Tecnológicas para Ingeniería.
+
+El objetivo es comparar diferentes flujos de trabajo
+con Git en proyectos de ingeniería.
+
+## Integrantes
+- Integrante 1: Coordinador
+- Integrante 2: Colaborador
+- Integrante 3: Colaborador
+
+## Tecnologías
+- Git
+- GitHub
+- GitHub Actions
+
+## Temas de investigación
+- Git Flow
+- GitHub Flow
+- Trunk-Based Development
+- CI/CD
+- Seguridad en Git
+
+## Objetivo
+Implementar un flujo de trabajo colaborativo
+utilizando ramas, commits y Pull Requests.
