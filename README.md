@@ -8,9 +8,9 @@ El objetivo es comparar diferentes flujos de trabajo
 con Git en proyectos de ingeniería.
 
 ## Integrantes
-- Integrante 1: Coordinador
-- Integrante 2: Colaborador
-- Integrante 3: Colaborador
+- Integrante 1: Vergara Tenicela Jhonatan Sebastian 
+- Integrante 2: Pari Sedano Franco Royer
+- Integrante 3: Saccsa Romero Flavio César
 
 ## Tecnologías
 - Git
