@@ -53,11 +53,10 @@ Después se abre el Pull Request desde la página del repositorio. Cuando ya se 
 Pasa cuando dos personas cambian la misma línea de un archivo en ramas distintas. Git no sabe cuál versión conservar y marca el lugar así:
 
 ```
-<<<<<<< HEAD
+HEAD
 const int PIN_SENSOR = 4;
-=======
 const int PIN_SENSOR = 15;
->>>>>>> feature/sensor-dht22
+feature/sensor-dht22
 ```
 
 La solución es abrir el archivo, decidir qué versión se queda (o mezclar las dos), borrar las líneas con `<<<<<<<`, `=======` y `>>>>>>>`, y guardar con `git add` y `git commit`. GitHub también permite hacerlo desde el propio Pull Request con el botón *Resolve conflicts* (Chacon & Straub, 2014).
