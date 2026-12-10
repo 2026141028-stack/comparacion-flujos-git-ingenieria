@@ -23,9 +23,9 @@ Analizar y comparar los principales flujos de trabajo de Git, comprendiendo su u
 
 | Integrante | Responsabilidad |
 |---|---|
-| Jhonatan Vergara | Investigación y documentación de Git Flow. |
-| Franco Pari | Investigación y documentación de GitHub Flow. |
-| Flavio | Investigación y documentación de Trunk-Based Development. |
+| Vergara Tenicela | Investigación y documentación de Git Flow. |
+| Pari Sedano | Investigación y documentación de GitHub Flow. |
+| Saccsa Romero | Investigación y documentación de Trunk-Based Development. |
 
 ## 5. Flujos de trabajo investigados
 
