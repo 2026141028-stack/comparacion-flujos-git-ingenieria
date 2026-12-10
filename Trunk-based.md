@@ -44,9 +44,14 @@ Es especialmente útil en las siguientes situaciones:
 
 En conclusión, Trunk-Based Development es recomendable para equipos que necesitan desarrollar software de manera rápida, colaborativa y continua, manteniendo una rama principal actualizada y estable.
 
-## 8. Fuentes consultadas
-- Trunk Based Development. (s. f.). *Introduction*. https://trunkbaseddevelopment.com/
+## 8. Fuentes bibliográficas
 
-- Atlassian. (s. f.). *Trunk-based development*. https://www.atlassian.com/continuous-delivery/continuous-integration/trunk-based-development
+1. Soares, E., Sizilio, G., Santos, J., et al. (2022). The effects of continuous integration on software development: A systematic literature review. *Empirical Software Engineering, 27*, 78. https://doi.org/10.1007/s10664-021-10114-1
 
-- Fowler, M. (2020). *Patterns for Managing Source Code Branches*. https://martinfowler.com/articles/branching-patterns.html
+2. Shahin, M., Babar, M. A., & Zhu, L. (2017). Continuous integration, delivery and deployment: A systematic review on approaches, tools, challenges and practices. *IEEE Access, 5*, 3909–3943. https://doi.org/10.1109/ACCESS.2017.2685629
+
+3. The continuity of continuous integration: Correlations and consequences. (2017). *Journal of Systems and Software, 127*, 150–167. https://doi.org/10.1016/j.jss.2017.02.003
+
+4. Trunk Based Development. (s. f.). *Introduction*. https://trunkbaseddevelopment.com/
+
+5. Zettler, K. (s. f.). *Trunk-based development*. Atlassian. https://www.atlassian.com/continuous-delivery/continuous-integration/trunk-based-development
