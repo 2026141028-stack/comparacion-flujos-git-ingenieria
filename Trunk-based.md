@@ -30,3 +30,16 @@ Se pueden utilizar ramas de corta duración para desarrollar funcionalidades, pe
 
 ## 6. Ejemplo en proyectos de ingeniería
 En un proyecto de desarrollo de un sistema de inventario, los programadores integran frecuentemente sus cambios en la rama principal. Así, todos trabajan sobre una versión actualizada del sistema y pueden detectar errores oportunamente.
+## 7. ¿Cuándo se recomienda utilizarlo?
+
+Trunk-Based Development se recomienda utilizarlo en proyectos donde varios desarrolladores trabajan simultáneamente y necesitan integrar sus cambios de manera frecuente en una rama principal compartida.
+
+Es especialmente útil en las siguientes situaciones:
+
+- **Equipos de desarrollo colaborativos:** cuando varios programadores trabajan en un mismo proyecto y necesitan mantener el código actualizado.
+- **Integración continua (CI):** cuando se desea integrar y probar los cambios constantemente para detectar errores rápidamente.
+- **Entrega continua (CD):** cuando el equipo necesita publicar nuevas funcionalidades y actualizaciones con frecuencia.
+- **Proyectos ágiles:** cuando se trabaja mediante ciclos cortos de desarrollo y se necesitan realizar cambios pequeños y frecuentes.
+- **Equipos que buscan reducir conflictos:** cuando se quiere evitar que las ramas permanezcan separadas durante mucho tiempo.
+
+En conclusión, Trunk-Based Development es recomendable para equipos que necesitan desarrollar software de manera rápida, colaborativa y continua, manteniendo una rama principal actualizada y estable.
